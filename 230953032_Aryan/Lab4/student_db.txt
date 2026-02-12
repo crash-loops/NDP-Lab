@@ -1,0 +1,4 @@
+101|Alex Johnson|123 Baker St|CSE|5|A|OS,CN,DBMS|CS301|88
+102|Maria Garcia|456 Oak Ave|ECE|3|B|Digital,Signals|EC201|92
+103|Sam Smith|789 Pine Rd|ME|7|C|Thermo,Fluids|ME401|75
+104|Mikel Arteta|Emirates Stadium|PE|9|E|Early Electric Inventions|EE212|49

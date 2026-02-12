@@ -1,0 +1,4 @@
+google.com 142.250.190.46
+github.com 140.82.121.4
+openai.com 13.107.246.40
+localhost 127.0.0.1
